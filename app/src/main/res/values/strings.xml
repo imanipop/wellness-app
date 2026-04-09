@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">WellnessApp_Imani</string>
+    <string name="meditation">
+        The following are the benefits of meditation:
+        \n\t 1.Lower anxiety 
+        \n\t 2.Reduced blood pressure 
+        \n\t 3.Increased self-awareness 
+        \n\t 4.Better pain management 
+        \n\t 5.Enhances focus
+    </string>
+
+    <string name="hydration_alert">
+        Kindly drink some water!!\n\t
+        The following are the benefits of taking water:
+        \n\t 1.Digests food
+        \n\t 2.Balances electrolytes
+        \n\t 3.Maintain a healthy blood level
+        \n\t 4.Keep tissues moistened
+        \n\t 5.Converts food to energy
+    </string>
+    
+    <string name="start_exercise">
+        The following are the benefits of exercising:
+        \n\t 1.Reduces weight
+        \n\t 2.Improves mood
+        \n\t 3.Boosts energy
+        \n\t 4.Combats health conditions
+        \n\t 5.Promotes better sleep
+    </string>
+
+    <string name="daily_motivation">
+        You can motivate your self by:
+         \n\t 1.Break large tasks to small tasks
+        \n\t 2.Figure out whats blocking you
+        \n\t 3.Give yourself a break and touch grass
+        \n\t 4.Set Goals to achieve each day
+        \n\t 5.Create a routine to follow
+    </string>
+    
+
+</resources>

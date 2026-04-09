@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".NutritionAdvice"
+    android:background="#2196F3">
+
+<!--    Text view-->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nutrition Advice"
+        android:textColor="@color/white"
+        android:textSize="30sp"
+        android:textAlignment="center"
+        android:textStyle="bold"
+        android:background="#2196F3"
+        android:layout_marginTop="30dp"/>
+
+<!--    Image view-->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/image6"
+        android:scaleType="fitCenter"
+        android:layout_margin="10dp"/>
+
+<!--    Text view for descriptions-->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/white"
+        android:text="The following should always be in your meal \n\t 1.Carbohydrates \n\t 2.Proteins \n\t 3.Vitamins"
+        android:textSize="20sp"
+        android:layout_margin="10dp"/>
+
+
+</LinearLayout>
